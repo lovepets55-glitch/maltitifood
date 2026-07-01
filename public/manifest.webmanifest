@@ -1,0 +1,16 @@
+{
+  "name": "Maltiti's Gourmet",
+  "short_name": "Maltiti's",
+  "description": "Order hearty platters, rice dishes, kenkey and shawarma from Maltiti's Gourmet in Vittin, Tamale.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#241B15",
+  "theme_color": "#241B15",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
